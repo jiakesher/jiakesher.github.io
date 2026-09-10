@@ -1,6 +1,212 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>华通APP报工操作手册</title>
+    <url>/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/</url>
+    <content><![CDATA[<h2 id="📌-前言"><a href="#📌-前言" class="headerlink" title="📌 前言"></a>📌 前言</h2><p>本文档旨在帮助生产一线员工快速掌握 <strong>智塑APP</strong> 的报工与自检报废操作流程。无论你是第一次使用，还是想巩固操作细节，这份指南都能帮你高效完成任务。</p>
+<hr>
+<h2 id="📋-目录"><a href="#📋-目录" class="headerlink" title="📋 目录"></a>📋 目录</h2><ol>
+<li><a href="#prepare">前置准备</a></li>
+<li><a href="#login">登录系统</a></li>
+<li><a href="#material">物料操作（注塑装配工序需操作）</a></li>
+<li><a href="#report">生产提报</a><ul>
+<li><a href="#normal">场景一：普通报工（不需要扫码）</a></li>
+<li><a href="#scan">场景二：扫码报工（通过便签二维码）</a></li>
+<li><a href="#unique">场景三：一物一码扫码报工（通过扫标签二维码）</a></li>
+<li><a href="#modify">生产提报修改操作</a></li>
+</ul>
+</li>
+<li><a href="#scrap">自检报废</a><ul>
+<li><a href="#scrap-steps">自检报废操作步骤</a></li>
+<li><a href="#scrap-cancel">自检报废撤销</a></li>
+</ul>
+</li>
+</ol>
+<hr>
+<p><a id="prepare"></a></p>
+<h2 id="1️⃣-前置准备"><a href="#1️⃣-前置准备" class="headerlink" title="1️⃣ 前置准备"></a>1️⃣ 前置准备</h2><ul>
+<li>在手机上完成 <strong>智塑APP</strong> 的安装。</li>
+<li>确保手机网络通畅。</li>
+<li><strong>Wi-Fi</strong>：<code>DS-HT</code>　<strong>密码</strong>：<code>dsjm@123</code></li>
+</ul>
+<hr>
+<p><a id="login"></a></p>
+<h2 id="2️⃣-登录系统"><a href="#2️⃣-登录系统" class="headerlink" title="2️⃣ 登录系统"></a>2️⃣ 登录系统</h2><div class="table-responsive">
+<table class="table table-bordered table-striped">
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>用户名</strong></td>
+<td align="left">手机号码</td>
+</tr>
+<tr>
+<td align="left"><strong>密码</strong></td>
+<td align="left"><code>123</code></td>
+</tr>
+</tbody></table>
+<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/login.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/login.png" alt="登录界面示意图"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">登录界面示意图</span></div></div></p>
+<hr>
+<p><a id="material"></a></p>
+<h2 id="3️⃣-物料操作（注塑装配工序「套活塞」或焊接需要操作）"><a href="#3️⃣-物料操作（注塑装配工序「套活塞」或焊接需要操作）" class="headerlink" title="3️⃣ 物料操作（注塑装配工序「套活塞」或焊接需要操作）"></a>3️⃣ 物料操作（注塑装配工序「套活塞」或焊接需要操作）</h2><blockquote>
+<p>⚠️ <strong>适用条件</strong>：仅当当前工序为 <strong>注塑装配（套活塞）或焊接</strong> 时，才需要执行本步骤。</p>
+</blockquote>
+<p>操作流程：</p>
+<ol>
+<li>点击工作台 → 点击 <strong>物料操作</strong>。</li>
+<li>找到当前机台生产的工单，点击 <strong>扫码加料</strong>。</li>
+<li>扫码完成后进入详细页面，将原料标签逐一扫码。</li>
+<li>确认所有标签信息无误后，点击 <strong>提交</strong>。</li>
+</ol>
+<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/Edit.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/Edit.png" alt="物料操作步骤1"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">物料操作步骤1</span></div></div><br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/ScanAdd.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/ScanAdd.png" alt="物料操作步骤2"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">物料操作步骤2</span></div></div><br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit.png" alt="物料操作步骤3"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">物料操作步骤3</span></div></div></p>
+<hr>
+<p><a id="report"></a></p>
+<h2 id="4️⃣-生产提报"><a href="#4️⃣-生产提报" class="headerlink" title="4️⃣ 生产提报"></a>4️⃣ 生产提报</h2><p>生产提报分为三种场景，请根据实际生产要求选择对应方式。</p>
+<p><a id="normal"></a></p>
+<h3 id="场景一：普通报工（不需要扫码）"><a href="#场景一：普通报工（不需要扫码）" class="headerlink" title="场景一：普通报工（不需要扫码）"></a>场景一：普通报工（不需要扫码）</h3><ol>
+<li><p>登录 APP 后，点击底部导航栏的 <strong>工作台</strong>。</p>
+</li>
+<li><p>在工作台页面，点击 <strong>生产提报</strong> 按钮。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/workbench.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/workbench.png" alt="工作台入口"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">工作台入口</span></div></div></p>
+</li>
+<li><p>进入生产提报页面后，根据图示查找目标工单。</p>
+</li>
+<li><p>找到对应工单后，<strong>点击进入工单详情页面</strong>，填写报工信息并提交。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/order-search.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/order-search.png" alt="工单查找与详情"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">工单查找与详情</span></div></div></p>
+<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/SubmitReprot.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/SubmitReprot.png" alt="生产提报"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">生产提报</span></div></div></p>
+</li>
+</ol>
+<hr>
+<p><a id="scan"></a></p>
+<h3 id="场景二：扫码报工（通过便签二维码）"><a href="#场景二：扫码报工（通过便签二维码）" class="headerlink" title="场景二：扫码报工（通过便签二维码）"></a>场景二：扫码报工（通过便签二维码）</h3><blockquote>
+<p><strong>整体流程</strong>：扫码定位工单 → 依次扫入所有报工标签 → 填写班次日期 → 确认提交</p>
+</blockquote>
+<h4 id="步骤详解"><a href="#步骤详解" class="headerlink" title="步骤详解"></a>步骤详解</h4><ol>
+<li><p><strong>第一次扫码定位工单</strong><br>在工作台页面点击 <strong>生产提报</strong> 图标进入生产提报页面，对准打印出来的标签二维码进行扫码。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scan-order1.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scan-order1.png" alt="扫码定位工单"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">扫码定位工单</span></div></div></p>
+</li>
+<li><p><strong>进入工单后依次扫码</strong><br>扫描每个待报工的产品标签，系统会自动识别并显示该标签对应的内容。</p>
+</li>
+<li><p><strong>填写报工信息</strong><br>将所有已经贴好的装箱单标签进行扫码，确认数量和其他必填信息后点击提交</p>
+<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E5%A1%AB%E5%86%99%E7%94%9F%E4%BA%A7%E6%8A%A5%E5%B7%A5%E4%BF%A1%E6%81%AF.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E5%A1%AB%E5%86%99%E7%94%9F%E4%BA%A7%E6%8A%A5%E5%B7%A5%E4%BF%A1%E6%81%AF.png" alt="填写报工相关信息"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">填写报工相关信息</span></div></div></p>
+<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report2.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report2.png" alt="扫码报工"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">扫码报工</span></div></div></p>
+</li>
+</ol>
+<hr>
+<p><a id="unique"></a></p>
+<h3 id="场景三：一物一码扫码报工（通过扫标签二维码）"><a href="#场景三：一物一码扫码报工（通过扫标签二维码）" class="headerlink" title="场景三：一物一码扫码报工（通过扫标签二维码）"></a>场景三：一物一码扫码报工（通过扫标签二维码）</h3><blockquote>
+<p><strong>整体流程</strong>：扫码定位工单 → 依次扫入产品的一物一码标签、围板箱二维码、外箱产品标签 → 填写班次日期 → 确认提交</p>
+</blockquote>
+<h4 id="步骤详解-1"><a href="#步骤详解-1" class="headerlink" title="步骤详解"></a>步骤详解</h4><ol>
+<li><p><strong>第一次扫码定位工单</strong><br>在工作台页面点击 <strong>生产提报</strong> 图标进入生产提报页面，对准打印出来的标签二维码进行扫码。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scan-order.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scan-order.png" alt="扫码定位工单"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">扫码定位工单</span></div></div></p>
+</li>
+<li><p><strong>进入工单后依次扫码</strong><br>扫描每个产品上的标签，系统会自动识别并显示该标签对应的内容。<br>建议按顺序逐个扫描，扫完一个再扫下一个，注意核对屏幕上显示的已扫描数量与实物是否一致。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report1.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report1.png" alt="扫码完成"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">扫码完成</span></div></div></p>
+</li>
+<li><p><strong>填写报工信息</strong><br>当围板箱装满规定数量后，需扫描围板箱二维码以及外箱标签二维码，将箱码与本次报工的产品关联。<br>在下方表单中选择 <strong>报工班次</strong> 和 <strong>报工日期</strong>，确认所有扫码信息（产品唯一码、箱码）无误后，点击 <strong>提交</strong> 按钮，会弹出一个<strong>请扫扫描外箱二维码</strong>的弹窗进行扫码完成报工。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report.png" alt="报工提交"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">报工提交</span></div></div></p>
+</li>
+</ol>
+<blockquote>
+<p>💡 <strong>操作提示</strong>：  </p>
+<ul>
+<li>一物一码标签为产品唯一标识，每个产品必须单独扫描，禁止漏扫或重复扫。  </li>
+<li>围板箱和外箱标签请在满箱时及时扫码，避免后续追溯信息缺失。  </li>
+<li>若单个围板箱未满，则暂不扫描箱码，待满箱后再操作。</li>
+</ul>
+</blockquote>
+<hr>
+<p><a id="modify"></a></p>
+<h3 id="生产提报修改操作"><a href="#生产提报修改操作" class="headerlink" title="生产提报修改操作"></a>生产提报修改操作</h3><blockquote>
+<p><strong>适用说明</strong>：目前仅支持修改 <strong>起模、止模、工时、备注</strong> 四个字段。</p>
+</blockquote>
+<p>操作流程：</p>
+<ol>
+<li>进入 <strong>生产提报记录</strong>。</li>
+<li>选择需要修改的提报记录，点击下方的 <strong>修改</strong> 按钮。</li>
+<li>在修改页面中，填写需要更正的信息。</li>
+<li>确认信息无误后，点击提交。</li>
+</ol>
+<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E7%94%9F%E4%BA%A7%E6%8F%90%E6%8A%A5%E4%BF%AE%E6%94%B9.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E7%94%9F%E4%BA%A7%E6%8F%90%E6%8A%A5%E4%BF%AE%E6%94%B9.png" alt="生产提报修改"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">生产提报修改</span></div></div></p>
+<hr>
+<h3 id="⚠️-其他重要要求"><a href="#⚠️-其他重要要求" class="headerlink" title="⚠️ 其他重要要求"></a>⚠️ 其他重要要求</h3><h4 id="工时填报规则"><a href="#工时填报规则" class="headerlink" title="工时填报规则"></a>工时填报规则</h4><ul>
+<li>同一产品进行多次报工时，<strong>只需在最后一次填报工时</strong>，无需重复填写。</li>
+</ul>
+<h4 id="工单状态限制"><a href="#工单状态限制" class="headerlink" title="工单状态限制"></a>工单状态限制</h4><ul>
+<li>❌ <strong>状态为”下发”时</strong>：无法提报，需联系班组长开启工单。</li>
+<li>❌ <strong>状态为”完成”或”强制结单”时</strong>：<strong>禁止再报工</strong>，请核对工单状态后再操作。</li>
+</ul>
+<hr>
+<p><a id="scrap"></a></p>
+<h2 id="5️⃣-自检报废"><a href="#5️⃣-自检报废" class="headerlink" title="5️⃣ 自检报废"></a>5️⃣ 自检报废</h2><p>当产品出现不良需报废处理时，通过此功能进行登记。</p>
+<p><a id="scrap-steps"></a></p>
+<h3 id="自检报废操作步骤"><a href="#自检报废操作步骤" class="headerlink" title="自检报废操作步骤"></a>自检报废操作步骤</h3><ol>
+<li><p>回到 <strong>工作台</strong>，点击 <strong>自检报废</strong> 图标。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-entry.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-entry.png" alt="自检报废入口"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">自检报废入口</span></div></div></p>
+</li>
+<li><p>进入页面后，可通过以下两种方式定位目标工单：</p>
+<ul>
+<li><strong>方式一</strong>：根据 <strong>产品名称</strong> 进行搜索，系统会列出该产品的所有工单。</li>
+<li><strong>方式二（推荐）</strong>：在搜索结果中，根据 <strong>产品工序描述</strong> 和 <strong>工位</strong> 信息，精准定位对应工单。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-search.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-search.png" alt="产品搜索"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">产品搜索</span></div></div></li>
+</ul>
+</li>
+<li><p>进入自检报废详情页后，按照页面提示填写报废数量、报废原因等信息，确认后提交。  </p>
+<p>场景一：如果是本道产生的次品不需要扫来料的标签</p>
+<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-form.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-form.png" alt="自检报废填写1"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">自检报废填写1</span></div></div></p>
+<p>场景二：如果是上道产生的次品需要扫来料的标签</p>
+<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-form2.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-form2.png" alt="自检报废填写2"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">自检报废填写2</span></div></div></p>
+</li>
+</ol>
+<hr>
+<p><a id="scrap-cancel"></a></p>
+<h3 id="自检报废撤销"><a href="#自检报废撤销" class="headerlink" title="自检报废撤销"></a>自检报废撤销</h3><p>如需撤销已提交的自检报废记录，可按以下步骤操作：</p>
+<p>操作流程：</p>
+<ol>
+<li>进入 <strong>自检报废记录</strong> 列表页面。</li>
+<li>找到需要撤销的报废记录，点击下方的 <strong>撤销</strong> 按钮。</li>
+<li>系统确认后，该条报废记录将被撤销（数据恢复）。</li>
+</ol>
+<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E8%87%AA%E6%A3%80%E6%8A%A5%E5%BA%9F%E6%92%A4%E9%94%80.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E8%87%AA%E6%A3%80%E6%8A%A5%E5%BA%9F%E6%92%A4%E9%94%80.png" alt="自检报废撤销"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">自检报废撤销</span></div></div></p>
+<hr>
+<h2 id="📌-更新记录"><a href="#📌-更新记录" class="headerlink" title="📌 更新记录"></a>📌 更新记录</h2><div class="table-responsive">
+<table class="table table-bordered table-striped">
+<thead>
+<tr>
+<th align="left">版本</th>
+<th align="left">日期</th>
+<th align="left">更新内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">v1.0</td>
+<td align="left">2026-08-04</td>
+<td align="left">初始版本，覆盖生产提报与自检报废全流程</td>
+</tr>
+<tr>
+<td align="left">v1.1</td>
+<td align="left">2026-08-05</td>
+<td align="left">新增“生产提报修改操作”章节，支持修改起模&#x2F;止模&#x2F;工时&#x2F;备注</td>
+</tr>
+<tr>
+<td align="left">v1.2</td>
+<td align="left">2026-08-05</td>
+<td align="left">新增“自检报废撤销”章节，支持撤销已提交的自检报废记录；调整目录结构，优化章节层级</td>
+</tr>
+<tr>
+<td align="left">v1.3</td>
+<td align="left">2026-08-12</td>
+<td align="left">完善“场景三：一物一码扫码报工”操作细节，增加扫码提示与注意事项</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>💡 如有疑问或操作异常，请及时联系现场班组长或IT支持人员。</p>
+</blockquote>
+]]></content>
+      <categories>
+        <category>工作指南</category>
+      </categories>
+      <tags>
+        <tag>SOP</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>华通一体机报工操作手册</title>
     <url>/2026/08/05/%E5%8D%8E%E9%80%9A%E6%B3%A8%E5%A1%91%E4%B8%80%E4%BD%93%E6%9C%BASOP/</url>
     <content><![CDATA[<h2 id="📌-前言"><a href="#📌-前言" class="headerlink" title="📌 前言"></a>📌 前言</h2><p>本文档专为华通厂区注塑车间的一线员工编写，详细说明从 <strong>标签打印</strong>、<strong>生产报工</strong> 到 <strong>自检报废</strong> 的完整操作流程。请按照步骤逐步操作，如有疑问请及时联系班组长。</p>
@@ -160,8 +366,8 @@
         <category>操作手册</category>
       </categories>
       <tags>
-        <tag>报工</tag>
         <tag>SOP</tag>
+        <tag>报工</tag>
         <tag>注塑</tag>
         <tag>一体机</tag>
         <tag>华通</tag>
@@ -254,212 +460,6 @@
         <tag>报工</tag>
         <tag>MES</tag>
         <tag>生产管理</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>华通APP报工操作手册</title>
-    <url>/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/</url>
-    <content><![CDATA[<h2 id="📌-前言"><a href="#📌-前言" class="headerlink" title="📌 前言"></a>📌 前言</h2><p>本文档旨在帮助生产一线员工快速掌握 <strong>智塑APP</strong> 的报工与自检报废操作流程。无论你是第一次使用，还是想巩固操作细节，这份指南都能帮你高效完成任务。</p>
-<hr>
-<h2 id="📋-目录"><a href="#📋-目录" class="headerlink" title="📋 目录"></a>📋 目录</h2><ol>
-<li><a href="#prepare">前置准备</a></li>
-<li><a href="#login">登录系统</a></li>
-<li><a href="#material">物料操作（注塑装配工序需操作）</a></li>
-<li><a href="#report">生产提报</a><ul>
-<li><a href="#normal">场景一：普通报工（不需要扫码）</a></li>
-<li><a href="#scan">场景二：扫码报工（通过便签二维码）</a></li>
-<li><a href="#unique">场景三：一物一码扫码报工（通过扫标签二维码）</a></li>
-<li><a href="#modify">生产提报修改操作</a></li>
-</ul>
-</li>
-<li><a href="#scrap">自检报废</a><ul>
-<li><a href="#scrap-steps">自检报废操作步骤</a></li>
-<li><a href="#scrap-cancel">自检报废撤销</a></li>
-</ul>
-</li>
-</ol>
-<hr>
-<p><a id="prepare"></a></p>
-<h2 id="1️⃣-前置准备"><a href="#1️⃣-前置准备" class="headerlink" title="1️⃣ 前置准备"></a>1️⃣ 前置准备</h2><ul>
-<li>在手机上完成 <strong>智塑APP</strong> 的安装。</li>
-<li>确保手机网络通畅。</li>
-<li><strong>Wi-Fi</strong>：<code>DS-HT</code>　<strong>密码</strong>：<code>dsjm@123</code></li>
-</ul>
-<hr>
-<p><a id="login"></a></p>
-<h2 id="2️⃣-登录系统"><a href="#2️⃣-登录系统" class="headerlink" title="2️⃣ 登录系统"></a>2️⃣ 登录系统</h2><div class="table-responsive">
-<table class="table table-bordered table-striped">
-<thead>
-<tr>
-<th align="left">项目</th>
-<th align="left">说明</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>用户名</strong></td>
-<td align="left">手机号码</td>
-</tr>
-<tr>
-<td align="left"><strong>密码</strong></td>
-<td align="left"><code>123</code></td>
-</tr>
-</tbody></table>
-<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/login.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/login.png" alt="登录界面示意图"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">登录界面示意图</span></div></div></p>
-<hr>
-<p><a id="material"></a></p>
-<h2 id="3️⃣-物料操作（注塑装配工序「套活塞」或焊接需要操作）"><a href="#3️⃣-物料操作（注塑装配工序「套活塞」或焊接需要操作）" class="headerlink" title="3️⃣ 物料操作（注塑装配工序「套活塞」或焊接需要操作）"></a>3️⃣ 物料操作（注塑装配工序「套活塞」或焊接需要操作）</h2><blockquote>
-<p>⚠️ <strong>适用条件</strong>：仅当当前工序为 <strong>注塑装配（套活塞）或焊接</strong> 时，才需要执行本步骤。</p>
-</blockquote>
-<p>操作流程：</p>
-<ol>
-<li>点击工作台 → 点击 <strong>物料操作</strong>。</li>
-<li>找到当前机台生产的工单，点击 <strong>扫码加料</strong>。</li>
-<li>扫码完成后进入详细页面，将原料标签逐一扫码。</li>
-<li>确认所有标签信息无误后，点击 <strong>提交</strong>。</li>
-</ol>
-<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/Edit.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/Edit.png" alt="物料操作步骤1"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">物料操作步骤1</span></div></div><br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/ScanAdd.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/ScanAdd.png" alt="物料操作步骤2"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">物料操作步骤2</span></div></div><br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit.png" alt="物料操作步骤3"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">物料操作步骤3</span></div></div></p>
-<hr>
-<p><a id="report"></a></p>
-<h2 id="4️⃣-生产提报"><a href="#4️⃣-生产提报" class="headerlink" title="4️⃣ 生产提报"></a>4️⃣ 生产提报</h2><p>生产提报分为三种场景，请根据实际生产要求选择对应方式。</p>
-<p><a id="normal"></a></p>
-<h3 id="场景一：普通报工（不需要扫码）"><a href="#场景一：普通报工（不需要扫码）" class="headerlink" title="场景一：普通报工（不需要扫码）"></a>场景一：普通报工（不需要扫码）</h3><ol>
-<li><p>登录 APP 后，点击底部导航栏的 <strong>工作台</strong>。</p>
-</li>
-<li><p>在工作台页面，点击 <strong>生产提报</strong> 按钮。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/workbench.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/workbench.png" alt="工作台入口"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">工作台入口</span></div></div></p>
-</li>
-<li><p>进入生产提报页面后，根据图示查找目标工单。</p>
-</li>
-<li><p>找到对应工单后，<strong>点击进入工单详情页面</strong>，填写报工信息并提交。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/order-search.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/order-search.png" alt="工单查找与详情"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">工单查找与详情</span></div></div></p>
-<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/SubmitReprot.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/SubmitReprot.png" alt="生产提报"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">生产提报</span></div></div></p>
-</li>
-</ol>
-<hr>
-<p><a id="scan"></a></p>
-<h3 id="场景二：扫码报工（通过便签二维码）"><a href="#场景二：扫码报工（通过便签二维码）" class="headerlink" title="场景二：扫码报工（通过便签二维码）"></a>场景二：扫码报工（通过便签二维码）</h3><blockquote>
-<p><strong>整体流程</strong>：扫码定位工单 → 依次扫入所有报工标签 → 填写班次日期 → 确认提交</p>
-</blockquote>
-<h4 id="步骤详解"><a href="#步骤详解" class="headerlink" title="步骤详解"></a>步骤详解</h4><ol>
-<li><p><strong>第一次扫码定位工单</strong><br>在工作台页面点击 <strong>生产提报</strong> 图标进入生产提报页面，对准打印出来的标签二维码进行扫码。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scan-order1.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scan-order1.png" alt="扫码定位工单"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">扫码定位工单</span></div></div></p>
-</li>
-<li><p><strong>进入工单后依次扫码</strong><br>扫描每个待报工的产品标签，系统会自动识别并显示该标签对应的内容。</p>
-</li>
-<li><p><strong>填写报工信息</strong><br>将所有已经贴好的装箱单标签进行扫码，确认数量和其他必填信息后点击提交</p>
-<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E5%A1%AB%E5%86%99%E7%94%9F%E4%BA%A7%E6%8A%A5%E5%B7%A5%E4%BF%A1%E6%81%AF.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E5%A1%AB%E5%86%99%E7%94%9F%E4%BA%A7%E6%8A%A5%E5%B7%A5%E4%BF%A1%E6%81%AF.png" alt="填写报工相关信息"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">填写报工相关信息</span></div></div></p>
-<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report2.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report2.png" alt="扫码报工"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">扫码报工</span></div></div></p>
-</li>
-</ol>
-<hr>
-<p><a id="unique"></a></p>
-<h3 id="场景三：一物一码扫码报工（通过扫标签二维码）"><a href="#场景三：一物一码扫码报工（通过扫标签二维码）" class="headerlink" title="场景三：一物一码扫码报工（通过扫标签二维码）"></a>场景三：一物一码扫码报工（通过扫标签二维码）</h3><blockquote>
-<p><strong>整体流程</strong>：扫码定位工单 → 依次扫入产品的一物一码标签、围板箱二维码、外箱产品标签 → 填写班次日期 → 确认提交</p>
-</blockquote>
-<h4 id="步骤详解-1"><a href="#步骤详解-1" class="headerlink" title="步骤详解"></a>步骤详解</h4><ol>
-<li><p><strong>第一次扫码定位工单</strong><br>在工作台页面点击 <strong>生产提报</strong> 图标进入生产提报页面，对准打印出来的标签二维码进行扫码。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scan-order.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scan-order.png" alt="扫码定位工单"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">扫码定位工单</span></div></div></p>
-</li>
-<li><p><strong>进入工单后依次扫码</strong><br>扫描每个产品上的标签，系统会自动识别并显示该标签对应的内容。<br>建议按顺序逐个扫描，扫完一个再扫下一个，注意核对屏幕上显示的已扫描数量与实物是否一致。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report1.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report1.png" alt="扫码完成"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">扫码完成</span></div></div></p>
-</li>
-<li><p><strong>填写报工信息</strong><br>当围板箱装满规定数量后，需扫描围板箱二维码以及外箱标签二维码，将箱码与本次报工的产品关联。<br>在下方表单中选择 <strong>报工班次</strong> 和 <strong>报工日期</strong>，确认所有扫码信息（产品唯一码、箱码）无误后，点击 <strong>提交</strong> 按钮完成报工。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/submit-report.png" alt="报工提交"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">报工提交</span></div></div></p>
-</li>
-</ol>
-<blockquote>
-<p>💡 <strong>操作提示</strong>：  </p>
-<ul>
-<li>一物一码标签为产品唯一标识，每个产品必须单独扫描，禁止漏扫或重复扫。  </li>
-<li>围板箱和外箱标签请在满箱时及时扫码，避免后续追溯信息缺失。  </li>
-<li>若单个围板箱未满，则暂不扫描箱码，待满箱后再操作。</li>
-</ul>
-</blockquote>
-<hr>
-<p><a id="modify"></a></p>
-<h3 id="生产提报修改操作"><a href="#生产提报修改操作" class="headerlink" title="生产提报修改操作"></a>生产提报修改操作</h3><blockquote>
-<p><strong>适用说明</strong>：目前仅支持修改 <strong>起模、止模、工时、备注</strong> 四个字段。</p>
-</blockquote>
-<p>操作流程：</p>
-<ol>
-<li>进入 <strong>生产提报记录</strong>。</li>
-<li>选择需要修改的提报记录，点击下方的 <strong>修改</strong> 按钮。</li>
-<li>在修改页面中，填写需要更正的信息。</li>
-<li>确认信息无误后，点击提交。</li>
-</ol>
-<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E7%94%9F%E4%BA%A7%E6%8F%90%E6%8A%A5%E4%BF%AE%E6%94%B9.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E7%94%9F%E4%BA%A7%E6%8F%90%E6%8A%A5%E4%BF%AE%E6%94%B9.png" alt="生产提报修改"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">生产提报修改</span></div></div></p>
-<hr>
-<h3 id="⚠️-其他重要要求"><a href="#⚠️-其他重要要求" class="headerlink" title="⚠️ 其他重要要求"></a>⚠️ 其他重要要求</h3><h4 id="工时填报规则"><a href="#工时填报规则" class="headerlink" title="工时填报规则"></a>工时填报规则</h4><ul>
-<li>同一产品进行多次报工时，<strong>只需在最后一次填报工时</strong>，无需重复填写。</li>
-</ul>
-<h4 id="工单状态限制"><a href="#工单状态限制" class="headerlink" title="工单状态限制"></a>工单状态限制</h4><ul>
-<li>❌ <strong>状态为”下发”时</strong>：无法提报，需联系班组长开启工单。</li>
-<li>❌ <strong>状态为”完成”或”强制结单”时</strong>：<strong>禁止再报工</strong>，请核对工单状态后再操作。</li>
-</ul>
-<hr>
-<p><a id="scrap"></a></p>
-<h2 id="5️⃣-自检报废"><a href="#5️⃣-自检报废" class="headerlink" title="5️⃣ 自检报废"></a>5️⃣ 自检报废</h2><p>当产品出现不良需报废处理时，通过此功能进行登记。</p>
-<p><a id="scrap-steps"></a></p>
-<h3 id="自检报废操作步骤"><a href="#自检报废操作步骤" class="headerlink" title="自检报废操作步骤"></a>自检报废操作步骤</h3><ol>
-<li><p>回到 <strong>工作台</strong>，点击 <strong>自检报废</strong> 图标。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-entry.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-entry.png" alt="自检报废入口"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">自检报废入口</span></div></div></p>
-</li>
-<li><p>进入页面后，可通过以下两种方式定位目标工单：</p>
-<ul>
-<li><strong>方式一</strong>：根据 <strong>产品名称</strong> 进行搜索，系统会列出该产品的所有工单。</li>
-<li><strong>方式二（推荐）</strong>：在搜索结果中，根据 <strong>产品工序描述</strong> 和 <strong>工位</strong> 信息，精准定位对应工单。<br><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-search.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-search.png" alt="产品搜索"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">产品搜索</span></div></div></li>
-</ul>
-</li>
-<li><p>进入自检报废详情页后，按照页面提示填写报废数量、报废原因等信息，确认后提交。  </p>
-<p>场景一：如果是本道产生的次品不需要扫来料的标签</p>
-<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-form.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-form.png" alt="自检报废填写1"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">自检报废填写1</span></div></div></p>
-<p>场景二：如果是上道产生的次品需要扫来料的标签</p>
-<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-form2.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/scrap-form2.png" alt="自检报废填写2"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">自检报废填写2</span></div></div></p>
-</li>
-</ol>
-<hr>
-<p><a id="scrap-cancel"></a></p>
-<h3 id="自检报废撤销"><a href="#自检报废撤销" class="headerlink" title="自检报废撤销"></a>自检报废撤销</h3><p>如需撤销已提交的自检报废记录，可按以下步骤操作：</p>
-<p>操作流程：</p>
-<ol>
-<li>进入 <strong>自检报废记录</strong> 列表页面。</li>
-<li>找到需要撤销的报废记录，点击下方的 <strong>撤销</strong> 按钮。</li>
-<li>系统确认后，该条报废记录将被撤销（数据恢复）。</li>
-</ol>
-<p><div class="img-item" data-src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E8%87%AA%E6%A3%80%E6%8A%A5%E5%BA%9F%E6%92%A4%E9%94%80.png" data-sub-html=".caption"><img src="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/%E8%87%AA%E6%A3%80%E6%8A%A5%E5%BA%9F%E6%92%A4%E9%94%80.png" alt="自检报废撤销"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">自检报废撤销</span></div></div></p>
-<hr>
-<h2 id="📌-更新记录"><a href="#📌-更新记录" class="headerlink" title="📌 更新记录"></a>📌 更新记录</h2><div class="table-responsive">
-<table class="table table-bordered table-striped">
-<thead>
-<tr>
-<th align="left">版本</th>
-<th align="left">日期</th>
-<th align="left">更新内容</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left">v1.0</td>
-<td align="left">2026-08-04</td>
-<td align="left">初始版本，覆盖生产提报与自检报废全流程</td>
-</tr>
-<tr>
-<td align="left">v1.1</td>
-<td align="left">2026-08-05</td>
-<td align="left">新增“生产提报修改操作”章节，支持修改起模&#x2F;止模&#x2F;工时&#x2F;备注</td>
-</tr>
-<tr>
-<td align="left">v1.2</td>
-<td align="left">2026-08-05</td>
-<td align="left">新增“自检报废撤销”章节，支持撤销已提交的自检报废记录；调整目录结构，优化章节层级</td>
-</tr>
-<tr>
-<td align="left">v1.3</td>
-<td align="left">2026-08-12</td>
-<td align="left">完善“场景三：一物一码扫码报工”操作细节，增加扫码提示与注意事项</td>
-</tr>
-</tbody></table>
-<blockquote>
-<p>💡 如有疑问或操作异常，请及时联系现场班组长或IT支持人员。</p>
-</blockquote>
-]]></content>
-      <categories>
-        <category>工作指南</category>
-      </categories>
-      <tags>
-        <tag>SOP</tag>
       </tags>
   </entry>
   <entry>
@@ -819,8 +819,8 @@
         <category>工作指南</category>
       </categories>
       <tags>
-        <tag>报工</tag>
         <tag>SOP</tag>
+        <tag>报工</tag>
         <tag>注塑</tag>
       </tags>
   </entry>
