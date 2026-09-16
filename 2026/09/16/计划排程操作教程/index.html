@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+<!--Description-->
+
+
+
+    <meta name="description" content="📌 前言本文档旨在帮助计划 &amp;#x2F; 生管人员快速掌握 MES 计划排程 的完整业务流程：从 ERP 创建工单、MES 排产与下发、生产报工统计，到最终的 ERP 生产入库。无论你是第一次接触排产工作，还是想巩固操作细节，这份指南都能帮你高效完成任务。
+
+📋 目录
+前置准备
+业务流程总览
+E"/>
+
+
+<!--Author-->
+
+    <meta name="author" content="jiakeshan"/>
+
+
+<!--Open Graph Title-->
+
+    <meta property="og:title" content="MES计划排程操作手册"/>
+
+
+<!--Open Graph Description-->
+
+    <meta property="og:description" content="📌 前言本文档旨在帮助计划 &amp;#x2F; 生管人员快速掌握 MES 计划排程 的完整业务流程：从 ERP 创建工单、MES 排产与下发、生产报工统计，到最终的 ERP 生产入库。无论你是第一次接触排产工作，还是想巩固操作细节，这份指南都能帮你高效完成任务。
+
+📋 目录
+前置准备
+业务流程总览
+E"/>
+
+
+<!--Open Graph Site Name-->
+    <meta property="og:site_name" content="DS-Blog"/>
+
+<!--Type page-->
+
+    <meta property="og:type" content="article"/>
+
+
+<!--Page Cover-->
+
+
+    <meta property="og:image" content="http://example.com/img/home-bg.jpg"/>
+
+
+<meta name="twitter:card" content="summary_large_image"/>
+
+
+
+
+    <meta name="twitter:image" content="http://example.com/img/home-bg.jpg"/>
+
+
+<!-- Title -->
+
+<title>MES计划排程操作手册 | DS-Blog</title>
+
+<!-- Bootstrap Core CSS -->
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css">
+
+<!-- Custom CSS -->
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+<!-- Custom Fonts -->
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.0/css/all.min.css" />
+<link href="//fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css"/>
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.0/css/all.min.css" />
+<link href="//fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="//fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
+
+<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+<!--[if lt IE 9]>
+<script src="//oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+<script src="//oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+
+<!-- Gallery -->
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/featherlight@1.4.0/src/featherlight.css" integrity="sha256-30DV/STftlyQ6v8yaOWlabammvCYtRJERLj/m0b3zno=" crossorigin="anonymous">
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/lightgallery@1.6.11/dist/css/lightgallery.min.css">
+
+<!-- favicon -->
+
+<link rel="icon" href="/img/favicon.png"/>
+
+
+
+    <!-- Google Analytics -->
+    
+
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+<!-- Head tag -->
+
+<body>
+
+    <!-- Menu -->
+    <!-- Navigation -->
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top bg-transparent position-absolute w-100 p-0" id="nav">
+    <div class="container pl-0 pr-0">
+        <!-- Brand and toggle get grouped for better mobile display -->
+        <div class="navbar-header page-scroll">
+            <a class="navbar-brand text-white p-1 pl-3" href="/">DS-Blog</a>
+        </div>
+        <div class="navbar-nav float-right">
+            <button class="btn btn-link search-btn navbar-item" data-toggle="modal" data-target="#searchModal">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+    </div>
+    <!-- /.container -->
+</nav>
+
+    <!-- Main Content -->
+    <!-- Page Header -->
+<!-- Set your background image for this header in your post front-matter: cover -->
+
+<header class="intro-header" style="background-image: url('/img/home-bg.jpg')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 text-center">
+                <div class="post-heading text-white">
+                    <h1>MES计划排程操作手册</h1>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Post Content -->
+<article>
+    <div class="container">
+        <div class="row">
+            <!-- Post Main Content -->
+            <div class="col-lg-8 offset-lg-2 col-md-10 offset-md-1">
+                
+                    <span class="meta d-inline-block">
+    
+        <i class="far fa-bookmark fa-fw"></i>
+        
+
+<a href="/categories/%E5%B7%A5%E4%BD%9C%E6%8C%87%E5%8D%97/">工作指南</a>
+
+    
+    
+    <!-- Date -->
+    
+        <span class="post-meta-split">&nbsp;|&nbsp;</span>
+        <i class="far fa-calendar-check fa-fw"></i>
+        2026-09-16
+    
+    <!-- word count and read count -->
+    
+
+    
+
+    
+</span>  
+                
+                <h2 id="📌-前言"><a href="#📌-前言" class="headerlink" title="📌 前言"></a>📌 前言</h2><p>本文档旨在帮助计划 &#x2F; 生管人员快速掌握 <strong>MES 计划排程</strong> 的完整业务流程：从 ERP 创建工单、MES 排产与下发、生产报工统计，到最终的 ERP 生产入库。无论你是第一次接触排产工作，还是想巩固操作细节，这份指南都能帮你高效完成任务。</p>
+<hr>
+<h2 id="📋-目录"><a href="#📋-目录" class="headerlink" title="📋 目录"></a>📋 目录</h2><ol>
+<li><a href="#prepare">前置准备</a></li>
+<li><a href="#overview">业务流程总览</a></li>
+<li><a href="#erp">ERP 创建工单</a></li>
+<li><a href="#mes">MES 排产与下发</a><ul>
+<li><a href="#station">场景一：检验、清理、装配、印刷等工序</a></li>
+<li><a href="#injection">场景二：注塑工序</a></li>
+</ul>
+</li>
+<li><a href="#statistics">生产统计</a></li>
+<li><a href="#stockin">ERP 生产入库</a><ul>
+<li><a href="#stockin-normal">场景一：非一物一码产品</a></li>
+<li><a href="#stockin-unique">场景二：一物一码产品</a></li>
+</ul>
+</li>
+<li><a href="#exception">常见异常与处理</a><ul>
+<li><a href="#sync-fail">工单同步失败</a></li>
+<li><a href="#no-relation">产品和模具设备未关联</a></li>
+</ul>
+</li>
+</ol>
+<hr>
+<p><a id="prepare"></a></p>
+<h2 id="1️⃣-前置准备"><a href="#1️⃣-前置准备" class="headerlink" title="1️⃣ 前置准备"></a>1️⃣ 前置准备</h2><div class="table-responsive">
+<table class="table table-bordered table-striped">
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>适用对象</strong></td>
+<td align="left">计划 &#x2F; 生管人员</td>
+</tr>
+<tr>
+<td align="left"><strong>涉及系统</strong></td>
+<td align="left">鼎捷 ERP（E10）、注塑大师 MES</td>
+</tr>
+<tr>
+<td align="left"><strong>前置条件</strong></td>
+<td align="left">已开通 ERP、MES 系统账号</td>
+</tr>
+</tbody></table>
+<hr>
+<p><a id="overview"></a></p>
+<h2 id="2️⃣-业务流程总览"><a href="#2️⃣-业务流程总览" class="headerlink" title="2️⃣ 业务流程总览"></a>2️⃣ 业务流程总览</h2><blockquote>
+<p><strong>整体流程</strong>：ERP 创建工单并审核 → 数分钟内自动同步至 MES（按生产 BOM 拆分工序工单）→ MES 排产、下发 → 报工统计 &#x2F; 每日数量核对 → ERP 生产入库</p>
+</blockquote>
+<p>各环节概览如下：</p>
+<div class="table-responsive">
+<table class="table table-bordered table-striped">
+<thead>
+<tr>
+<th align="left">序号</th>
+<th align="left">环节</th>
+<th align="left">操作位置</th>
+<th align="left">关键动作</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">1</td>
+<td align="left">创建工单</td>
+<td align="left">ERP</td>
+<td align="left">填写单据类型、产品品名、预计产量、工单明细，确认无误后审核</td>
+</tr>
+<tr>
+<td align="left">2</td>
+<td align="left">工单同步</td>
+<td align="left">MES（自动）</td>
+<td align="left">审核后数分钟内自动同步；系统按产品生产 BOM 的工序自动拆分为对应工序的工单</td>
+</tr>
+<tr>
+<td align="left">3</td>
+<td align="left">排产与下发</td>
+<td align="left">MES</td>
+<td align="left">选择工序工单，先排产、后下发</td>
+</tr>
+<tr>
+<td align="left">4</td>
+<td align="left">生产统计</td>
+<td align="left">MES</td>
+<td align="left">每日核对注塑及后道工序报工数量，异常记录可校正 &#x2F; 作废等</td>
+</tr>
+<tr>
+<td align="left">5</td>
+<td align="left">生产入库</td>
+<td align="left">ERP</td>
+<td align="left">根据工单号在 ERP 做生产入库单</td>
+</tr>
+</tbody></table>
+<hr>
+<p><a id="erp"></a></p>
+<h2 id="3️⃣-ERP-创建工单"><a href="#3️⃣-ERP-创建工单" class="headerlink" title="3️⃣ ERP 创建工单"></a>3️⃣ ERP 创建工单</h2><ol>
+<li>进入「制造 → <strong>维护工单</strong>」。</li>
+<li>按以下顺序填写并确认关键信息：<strong>单据类型</strong> → <strong>产品品名</strong> → <strong>预计产量</strong> → <strong>工单明细</strong>（材料及用量）。</li>
+<li>确认无误后，对工单进行 <strong>审核</strong>。</li>
+</ol>
+<p><div class="img-item" data-src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/erp-workorder.png" data-sub-html=".caption"><img src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/erp-workorder.png" alt="ERP「维护工单」界面"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">ERP「维护工单」界面</span></div></div></p>
+<hr>
+<p><a id="mes"></a></p>
+<h2 id="4️⃣-MES-排产与下发"><a href="#4️⃣-MES-排产与下发" class="headerlink" title="4️⃣ MES 排产与下发"></a>4️⃣ MES 排产与下发</h2><p>ERP 工单审核后，数分钟内会自动同步至 MES。同步时，系统根据该产品编号对应 <strong>生产 BOM</strong> 的工序，自动拆分为对应工序的工单（如注塑、检验、包装等），随后选择对应的工序工单进行排产和下发。</p>
+<blockquote>
+<p>⚠️ <strong>操作原则</strong>：先排产，后下发。</p>
+</blockquote>
+<p><a id="station"></a></p>
+<h3 id="场景一：检验、清理、装配、印刷等工序"><a href="#场景一：检验、清理、装配、印刷等工序" class="headerlink" title="场景一：检验、清理、装配、印刷等工序"></a>场景一：检验、清理、装配、印刷等工序</h3><blockquote>
+<p><strong>整体流程</strong>：选择工位 → 排产 → 下发</p>
+</blockquote>
+<p>只需选择 <strong>工位</strong>，即可完成排产和下发。</p>
+<p><div class="img-item" data-src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mes-schedule-station.png" data-sub-html=".caption"><img src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mes-schedule-station.png" alt="普通工序排产下发（选择工位即可）"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">普通工序排产下发（选择工位即可）</span></div></div></p>
+<hr>
+<p><a id="injection"></a></p>
+<h3 id="场景二：注塑工序"><a href="#场景二：注塑工序" class="headerlink" title="场景二：注塑工序"></a>场景二：注塑工序</h3><blockquote>
+<p>⚠️ <strong>适用条件</strong>：注塑工序排产前，需先完成 <strong>产品和模具、设备的关联</strong>，否则无法选择模具和工位。</p>
+</blockquote>
+<blockquote>
+<p><strong>整体流程</strong>：维护产品与模具、设备关联 → 选择模具 &#x2F; 工位 → 排产 → 下发</p>
+</blockquote>
+<p>完成关联后，再进行排产和下发。</p>
+<p><div class="img-item" data-src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mes-schedule-mold.png" data-sub-html=".caption"><img src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mes-schedule-mold.png" alt="注塑工序排产（需先关联模具 / 设备）"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">注塑工序排产（需先关联模具 / 设备）</span></div></div></p>
+<hr>
+<p><a id="statistics"></a></p>
+<h2 id="5️⃣-生产统计"><a href="#5️⃣-生产统计" class="headerlink" title="5️⃣ 生产统计"></a>5️⃣ 生产统计</h2><h3 id="注塑生产日报表"><a href="#注塑生产日报表" class="headerlink" title="注塑生产日报表"></a>注塑生产日报表</h3><p>注塑和后道工序的每日统计报表，用于 <strong>每天生产数量的核对</strong>。</p>
+<p><div class="img-item" data-src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mes-daily-report.png" data-sub-html=".caption"><img src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mes-daily-report.png" alt="注塑生产日报表"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">注塑生产日报表</span></div></div></p>
+<h3 id="生产提报记录"><a href="#生产提报记录" class="headerlink" title="生产提报记录"></a>生产提报记录</h3><p>可查询原始的生产提报（报工）记录。对报工异常的记录，支持以下修正操作：</p>
+<div class="table-responsive">
+<table class="table table-bordered table-striped">
+<thead>
+<tr>
+<th align="left">操作</th>
+<th align="left">说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>校正</strong></td>
+<td align="left">修正报工数量等数据</td>
+</tr>
+<tr>
+<td align="left"><strong>作废 &#x2F; 作废补录</strong></td>
+<td align="left">作废错误记录，并补录正确数据</td>
+</tr>
+<tr>
+<td align="left"><strong>修改报工</strong></td>
+<td align="left">修改报工工时</td>
+</tr>
+<tr>
+<td align="left"><strong>修改备注</strong></td>
+<td align="left">补充或修改备注信息</td>
+</tr>
+</tbody></table>
+<p><div class="img-item" data-src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mes-report-records.png" data-sub-html=".caption"><img src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mes-report-records.png" alt="生产提报记录"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">生产提报记录</span></div></div></p>
+<hr>
+<p><a id="stockin"></a></p>
+<h2 id="6️⃣-ERP-生产入库"><a href="#6️⃣-ERP-生产入库" class="headerlink" title="6️⃣ ERP 生产入库"></a>6️⃣ ERP 生产入库</h2><p><a id="stockin-normal"></a></p>
+<h3 id="场景一：非一物一码产品"><a href="#场景一：非一物一码产品" class="headerlink" title="场景一：非一物一码产品"></a>场景一：非一物一码产品</h3><p>在 ERP 上按正常流程做 <strong>生产入库单</strong>。</p>
+<hr>
+<p><a id="stockin-unique"></a></p>
+<h3 id="场景二：一物一码产品"><a href="#场景二：一物一码产品" class="headerlink" title="场景二：一物一码产品"></a>场景二：一物一码产品</h3><blockquote>
+<p>⚠️ <strong>适用说明</strong>：一物一码产品在 ERP 做生产入库单时，必须注意以下 4 点。</p>
+</blockquote>
+<ol>
+<li><strong>注塑半成品</strong>：❌ 普通报工的注塑半成品 <strong>不能</strong> 做 ERP 生产入库单；只有 <strong>扫码报工</strong> 的注塑半成品才能做入库单。</li>
+<li><strong>零头箱</strong>：检验完成后的零头箱先入 <strong>成品现场仓</strong>；待整箱完成后，追加的零头入成品仓，原零头箱再 <strong>调拨</strong> 至成品仓。</li>
+<li><strong>未检验产品换标签</strong>：❌ 不能开返工单，需在 <strong>新的工单</strong> 里打印条码进行更换。</li>
+<li><strong>已检验成品换标签</strong>：需开 <strong>返工单</strong>，并同时做返工单的 <strong>领料单</strong>；返工完成的数量通过 <strong>返工单单号</strong> 做生产入库单。</li>
+</ol>
+<hr>
+<p><a id="exception"></a></p>
+<h2 id="7️⃣-常见异常与处理"><a href="#7️⃣-常见异常与处理" class="headerlink" title="7️⃣ 常见异常与处理"></a>7️⃣ 常见异常与处理</h2><p><a id="sync-fail"></a></p>
+<h3 id="工单同步失败"><a href="#工单同步失败" class="headerlink" title="工单同步失败"></a>工单同步失败</h3><p><strong>现象</strong>：工单未按预期出现在 MES 待排产列表中；在「数据同步 → <strong>计划单数据同步</strong>」中可查到同步状态为「失败」的记录（常见失败原因：<strong>工艺路线不存在</strong>）。</p>
+<p><strong>处理步骤</strong>：</p>
+<ol>
+<li>打开「数据同步 → <strong>计划单数据同步</strong>」，筛选同步状态 &#x3D; 失败，查看失败原因。</li>
+<li>根据失败原因补齐对应基础资料（如维护产品的 <strong>工艺路线 &#x2F; 生产 BOM</strong>）。</li>
+<li>重新同步，确认状态变为「成功」后，再进行排产。</li>
+</ol>
+<p><div class="img-item" data-src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/sync-failed.png" data-sub-html=".caption"><img src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/sync-failed.png" alt="计划单数据同步失败示例（失败原因：工艺路线不存在）"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">计划单数据同步失败示例（失败原因：工艺路线不存在）</span></div></div></p>
+<hr>
+<p><a id="no-relation"></a></p>
+<h3 id="产品和模具设备未关联"><a href="#产品和模具设备未关联" class="headerlink" title="产品和模具设备未关联"></a>产品和模具设备未关联</h3><p><strong>现象</strong>：注塑工单排产时，界面下方「<strong>模具编号</strong>」「<strong>工位编号</strong>」列表为空，无法选择。</p>
+<p><strong>影响</strong>：注塑工序无法完成排产与下发。</p>
+<p><strong>处理步骤</strong>：</p>
+<ol>
+<li>在「<strong>模具与产品设备关联</strong>」功能中，维护产品与模具、设备的对应关系。</li>
+<li>返回「<strong>排产下发</strong>」重新查询该工单，确认模具、工位信息已正常带出。</li>
+<li>完成排产与下发。</li>
+</ol>
+<p><div class="img-item" data-src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mold-empty.png" data-sub-html=".caption"><img src="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/mold-empty.png" alt="模具 / 工位信息为空（未维护关联）"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">模具 / 工位信息为空（未维护关联）</span></div></div></p>
+<hr>
+<h2 id="📌-更新记录"><a href="#📌-更新记录" class="headerlink" title="📌 更新记录"></a>📌 更新记录</h2><div class="table-responsive">
+<table class="table table-bordered table-striped">
+<thead>
+<tr>
+<th align="left">版本</th>
+<th align="left">日期</th>
+<th align="left">更新内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">v1.0</td>
+<td align="left">2026-09-16</td>
+<td align="left">初始版本，覆盖 ERP 创建工单 → MES 排产下发 → 生产统计 → ERP 生产入库全流程，含常见异常处理</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>💡 如有疑问或操作异常，请及时联系现场班组长或 IT 支持人员。</p>
+</blockquote>
+
+            </div>
+
+            <!-- Post information -->
+            
+    <div class="col-lg-8 offset-lg-2 col-md-10 offset-md-1 post-tags">
+        
+            <i class="fas fa-tag" style="vertical-align: middle;font-size: .8rem;"></i>
+            tags:&nbsp;
+            
+            
+        
+            <a href="/tags/SOP/">#SOP</a>
+        
+    </div>
+
+            
+    <div class="col-lg-8 offset-lg-2 col-md-10 offset-md-1">
+        <ul class="pagination d-block text-center">
+            
+            
+                <li class="next page-item d-inline"><a href="/2026/08/11/%E6%A3%80%E9%AA%8C%E7%8F%AD%E3%80%81%E8%87%AA%E5%8A%A8%E5%8C%96%E3%80%81%E5%8D%B0%E5%88%B7%E6%8A%A5%E5%B7%A5%E6%95%99%E7%A8%8B/" class="page-link float-right">上一页  &rarr;</a></li>
+            
+        </ul>
+    </div>
+
+
+            
+                <!-- Comments -->
+                
+
+                
+
+            
+
+        </div>
+    </div>
+</article> 
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tocbot/4.4.2/tocbot.css">
+    <style>
+        #toc-content .toc-link::before {
+            background-color: transparent;
+            max-height: 25px;
+        }
+
+        #toc-content .toc-link.is-active-link::before {
+            background-color: #404040;
+        }
+    </style>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/tocbot/4.4.2/tocbot.min.js"></script>
+    <div class="ui-toc dropup scrollspy-body pull-right" style="right: 3%;">
+        <button type="button" class="toc-btn btn btn-light" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-display="static">
+            <i class="fas fa-list"></i>
+        </button>
+        <div class="dropdown-menu dropdown-menu-right p-2"  aria-labelledby="tocLabel">
+            <div class="toc-widget">
+                <div id="toc-content" class="text-truncate">
+                </div>
+            </div>
+            <div class="toc-menu pt-3 pl-4">
+                <a class="expand-toggle d-block py-1" href="#"><span class="expand-text">全部展开</span><span class="close-text" style="display: none;">全部收起</span></a>
+                <a class="back-to-top d-block py-1" href="#">回到顶部</a>
+                <a class="go-to-bottom d-block py-1" href="#">移至底部</a>
+            </div>
+        </div>
+    </div>
+    <script>
+        tocbot.init({
+            // Where to render the table of contents.
+            tocSelector: '#toc-content',
+            // Where to grab the headings to build the table of contents.
+            contentSelector: 'article',
+            // Which headings to grab inside of the contentSelector element.
+            headingSelector: 'h1, h2, h3',
+            // For headings inside relative or absolute positioned containers within content.
+            hasInnerContainers: true,
+        });
+    </script>
+
+
+    
+
+
+    <!-- Footer -->
+    <hr />
+
+<!-- Footer -->
+<footer id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 offset-lg-2 col-md-10 offset-md-1 text-center">
+                <ul class="list-inline">
+                    
+
+                    
+
+                    
+
+                    
+
+                    
+
+                    
+                </ul>
+                <ul class="copyright footer-menu list-inline">
+                    
+                    
+                        <li class="list-inline-item">
+                            
+                            
+                            <a href="/">
+                                
+                                    首页
+                                
+                            </a>
+                        </li>
+                    
+                        <li class="list-inline-item">
+                            
+                                <span class="copyright-split">&nbsp;|&nbsp;</span>
+                            
+                            
+                            <a href="/archives">
+                                
+                                    归档
+                                
+                            </a>
+                        </li>
+                    
+                        <li class="list-inline-item">
+                            
+                                <span class="copyright-split">&nbsp;|&nbsp;</span>
+                            
+                            
+                            <a href="/tags">
+                                
+                                    标签
+                                
+                            </a>
+                        </li>
+                    
+                        <li class="list-inline-item">
+                            
+                                <span class="copyright-split">&nbsp;|&nbsp;</span>
+                            
+                            
+                            <a href="/categories">
+                                
+                                    分类
+                                
+                            </a>
+                        </li>
+                    
+                        <li class="list-inline-item">
+                            
+                                <span class="copyright-split">&nbsp;|&nbsp;</span>
+                            
+                            
+                            <a href="/about">
+                                
+                                    关于
+                                
+                            </a>
+                        </li>
+                    
+                </ul>
+                <p class="copyright footer-author">
+                    &copy; -2026 
+                    <a rel="external" class="copyright-link" href="" target="_blank">jiakeshan</a><br/>
+                    Powered by <a rel="external" class="copyright-link" href="https://hexo.io/" target="_blank">Hexo</a>  
+                    <span class="copyright-split">&nbsp;|&nbsp;&nbsp;</span>
+                    Theme <a rel="external" class="copyright-link" href="https://github.com/luswdev/hexo-theme-clean.git" target="_blank">Clean</a>
+                    
+                    
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+    <!-- After footer scripts -->
+    <!-- jQuery -->
+<script src="//cdn.jsdelivr.net/npm/jquery@2.1.4/dist/jquery.min.js"></script>
+
+<!-- For drop down -->
+<script src="//cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+
+<!-- Bootstrap -->
+<script src="//cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"></script>
+<!-- Gallery -->
+<script src="//cdn.jsdelivr.net/npm/lightgallery@1.6.11/dist/js/lightgallery-all.min.js"></script>
+<!-- Busuanzi -->
+
+
+<!-- Search script -->
+
+<script src="/js/search.js"></script>
+
+<script type="text/javascript">
+    $(function () {
+        searchFunc( '/search.xml' , 'searchInput', 'searchResult');
+    });
+</script>
+
+
+
+<script src="/js/main.js"></script>
+
+
+
+    <!-- Search Modal -->
+    <!-- Modal -->
+<div class="modal fade" id="searchModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+        <div class="modal-content overflow-auto">
+            <div class="modal-header">
+                <input type="text" class="form-control" placeholder="搜索关键词..." id="searchInput">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <div id="searchResult">
+                    <div class="search-empty text-center text-muted p-5">
+                        <i class="far fa-meh"></i>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </div>
+</div>
+
+
+</body>
+</html>
