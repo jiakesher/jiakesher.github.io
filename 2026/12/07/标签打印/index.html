@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+<!--Description-->
+
+
+
+    <meta name="description" content="📌 前言本文档专为 跟单、仓库等相关人员 编写，详细说明 标签打印 的完整操作流程。请按照步骤逐步操作，如有疑问请及时联系班组长或IT支持人员。
+
+📋 目录
+前置准备
+装箱标签打印Web端
+操作步骤
+其他情况
+
+
+
+
+
+1️⃣ 前置准备
+需要找到检验班正在生产中的工单。
+
+
+进入 生产管理 → "/>
+
+
+<!--Author-->
+
+    <meta name="author" content="jiakeshan"/>
+
+
+<!--Open Graph Title-->
+
+    <meta property="og:title" content="标签打印操作手册"/>
+
+
+<!--Open Graph Description-->
+
+    <meta property="og:description" content="📌 前言本文档专为 跟单、仓库等相关人员 编写，详细说明 标签打印 的完整操作流程。请按照步骤逐步操作，如有疑问请及时联系班组长或IT支持人员。
+
+📋 目录
+前置准备
+装箱标签打印Web端
+操作步骤
+其他情况
+
+
+
+
+
+1️⃣ 前置准备
+需要找到检验班正在生产中的工单。
+
+
+进入 生产管理 → "/>
+
+
+<!--Open Graph Site Name-->
+    <meta property="og:site_name" content="DS-Blog"/>
+
+<!--Type page-->
+
+    <meta property="og:type" content="article"/>
+
+
+<!--Page Cover-->
+
+
+    <meta property="og:image" content="http://example.com/img/home-bg.jpg"/>
+
+
+<meta name="twitter:card" content="summary_large_image"/>
+
+
+
+
+    <meta name="twitter:image" content="http://example.com/img/home-bg.jpg"/>
+
+
+<!-- Title -->
+
+<title>标签打印操作手册 | DS-Blog</title>
+
+<!-- Bootstrap Core CSS -->
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css">
+
+<!-- Custom CSS -->
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+<!-- Custom Fonts -->
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.0/css/all.min.css" />
+<link href="//fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css"/>
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.0/css/all.min.css" />
+<link href="//fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="//fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
+
+<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+<!--[if lt IE 9]>
+<script src="//oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+<script src="//oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+
+<!-- Gallery -->
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/featherlight@1.4.0/src/featherlight.css" integrity="sha256-30DV/STftlyQ6v8yaOWlabammvCYtRJERLj/m0b3zno=" crossorigin="anonymous">
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/lightgallery@1.6.11/dist/css/lightgallery.min.css">
+
+<!-- favicon -->
+
+<link rel="icon" href="/img/favicon.png"/>
+
+
+
+    <!-- Google Analytics -->
+    
+
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+<!-- Head tag -->
+
+<body>
+
+    <!-- Menu -->
+    <!-- Navigation -->
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top bg-transparent position-absolute w-100 p-0" id="nav">
+    <div class="container pl-0 pr-0">
+        <!-- Brand and toggle get grouped for better mobile display -->
+        <div class="navbar-header page-scroll">
+            <a class="navbar-brand text-white p-1 pl-3" href="/">DS-Blog</a>
+        </div>
+        <div class="navbar-nav docs-top-navigation">
+            
+                
+                
+                <a class="nav-link navbar-item text-white docs-top-link" href="/">
+                    <i class="fas fa-home docs-top-icon"></i>
+                    <span>首页</span>
+                </a>
+            
+                
+                
+                <a class="nav-link navbar-item text-white docs-top-link" href="/categories/%E6%9D%A1%E7%A0%81%E5%BD%95%E5%85%A5/">
+                    <i class="fas fa-briefcase docs-top-icon"></i>
+                    <span>条码录入</span>
+                </a>
+            
+                
+                
+                <a class="nav-link navbar-item text-white docs-top-link" href="/categories/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/">
+                    <i class="fas fa-print docs-top-icon"></i>
+                    <span>标签打印</span>
+                </a>
+            
+                
+                
+                <a class="nav-link navbar-item text-white docs-top-link" href="/categories/%E6%8A%A5%E5%B7%A5%E6%89%8B%E5%86%8C/">
+                    <i class="fas fa-book docs-top-icon"></i>
+                    <span>报工手册</span>
+                </a>
+            
+                
+                
+                <a class="nav-link navbar-item text-white docs-top-link" href="/categories/%E5%9F%BA%E7%A1%80%E8%B5%84%E6%96%99/">
+                    <i class="fas fa-clipboard-check docs-top-icon"></i>
+                    <span>基础资料</span>
+                </a>
+            
+                
+                
+                <a class="nav-link navbar-item text-white docs-top-link" href="/categories/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B/">
+                    <i class="fas fa-calendar-alt docs-top-icon"></i>
+                    <span>计划排程</span>
+                </a>
+            
+        </div>
+        <div class="navbar-nav float-right">
+            <button class="btn btn-link search-btn navbar-item" data-toggle="modal" data-target="#searchModal">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+    </div>
+    <!-- /.container -->
+</nav>
+
+
+    <!-- Main Content -->
+    <!-- Page Header -->
+<!-- Set your background image for this header in your post front-matter: cover -->
+
+<header class="intro-header" style="background-image: url('/img/home-bg.jpg')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 text-center">
+                <div class="post-heading text-white">
+                    <h1>标签打印操作手册</h1>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Post Content -->
+<article>
+    
+    <div class="container docs-wide-container">
+        <div class="row docs-layout docs-desktop-grid">
+            
+                
+<style>
+    :root {
+        --docs-sidebar-min-width: 200px;
+        --docs-sidebar-width: 285px;
+        --docs-sidebar-gap: 28px;
+        --docs-sidebar-sticky-top: 88px;
+        --docs-page-left: 20px;
+        --docs-page-right: 32px;
+        --docs-content-width: 960px;
+    }
+
+    .docs-wide-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: var(--docs-page-left);
+        padding-right: var(--docs-page-right);
+    }
+
+    
+
+    @media screen and (max-width: 900px) {
+        .docs-layout.docs-desktop-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .docs-sidebar {
+            position: static;
+            max-width: none;
+            margin-bottom: 22px;
+        }
+
+        .docs-sidebar-inner {
+            max-height: 430px;
+        }
+
+        .docs-submenu-link {
+            white-space: normal;
+        }
+
+        .docs-layout.docs-desktop-grid .docs-sidebar {
+            order: 0;
+        }
+
+        .docs-layout.docs-desktop-grid .docs-main {
+            order: 0;
+        }
+    }
+</style>
+    <nav class="docs-sidebar col-lg-3 col-md-12" aria-label="文档目录">
+        <div class="docs-sidebar-inner">
+            
+            
+            
+            
+                
+                
+                
+                
+                
+                <div class="docs-nav-item ">
+                    <div class="docs-nav-heading">
+                        <a class="docs-nav-link" href="/">
+                            <i class="fas fa-home docs-nav-icon"></i>
+                            <span>首页</span>
+                        </a>
+                        
+                    </div>
+                    
+                </div>
+            
+                
+                
+                
+                
+                
+                <div class="docs-nav-item ">
+                    <div class="docs-nav-heading">
+                        <a class="docs-nav-link" href="/categories/%E6%9D%A1%E7%A0%81%E5%BD%95%E5%85%A5/">
+                            <i class="fas fa-briefcase docs-nav-icon"></i>
+                            <span>条码录入</span>
+                        </a>
+                        
+                            <button class="docs-nav-toggle" type="button" data-toggle="collapse" data-target="#docs-section-1" aria-expanded="false" aria-controls="docs-section-1">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        
+                    </div>
+                    
+                        <div class="collapse docs-submenu " id="docs-section-1">
+                            
+                            
+                                
+                                    <a class="docs-submenu-link " href="/2026/12/02/%E6%9D%A1%E7%A0%81%E5%BD%95%E5%85%A5/">
+                                        <span>条码录入操作手册</span>
+                                    </a>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+                
+                
+                
+                
+                
+                <div class="docs-nav-item is-active">
+                    <div class="docs-nav-heading">
+                        <a class="docs-nav-link" href="/categories/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/">
+                            <i class="fas fa-print docs-nav-icon"></i>
+                            <span>标签打印</span>
+                        </a>
+                        
+                            <button class="docs-nav-toggle" type="button" data-toggle="collapse" data-target="#docs-section-2" aria-expanded="true" aria-controls="docs-section-2">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        
+                    </div>
+                    
+                        <div class="collapse docs-submenu show" id="docs-section-2">
+                            
+                            
+                                
+                                    <a class="docs-submenu-link is-active" href="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/">
+                                        <span>标签打印操作手册</span>
+                                    </a>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+                
+                
+                
+                
+                
+                <div class="docs-nav-item ">
+                    <div class="docs-nav-heading">
+                        <a class="docs-nav-link" href="/categories/%E6%8A%A5%E5%B7%A5%E6%89%8B%E5%86%8C/">
+                            <i class="fas fa-book docs-nav-icon"></i>
+                            <span>报工手册</span>
+                        </a>
+                        
+                            <button class="docs-nav-toggle" type="button" data-toggle="collapse" data-target="#docs-section-3" aria-expanded="false" aria-controls="docs-section-3">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        
+                    </div>
+                    
+                        <div class="collapse docs-submenu " id="docs-section-3">
+                            
+                            
+                                
+                                    <a class="docs-submenu-link " href="/2026/08/11/%E6%A3%80%E9%AA%8C%E7%8F%AD%E3%80%81%E8%87%AA%E5%8A%A8%E5%8C%96%E3%80%81%E5%8D%B0%E5%88%B7%E6%8A%A5%E5%B7%A5%E6%95%99%E7%A8%8B/">
+                                        <span>检验班、自动化、印刷报工操作手册</span>
+                                    </a>
+                                
+                                    <a class="docs-submenu-link " href="/2026/08/08/%E9%B8%BF%E5%A4%A9%E3%80%81%E8%80%81%E5%8E%82%E6%8A%A5%E5%B7%A5%E6%95%99%E7%A8%8B/">
+                                        <span>老厂、鸿天注塑报工操作手册</span>
+                                    </a>
+                                
+                                    <a class="docs-submenu-link " href="/2026/08/05/%E5%8D%8E%E9%80%9A%E6%B3%A8%E5%A1%91%E4%B8%80%E4%BD%93%E6%9C%BASOP/">
+                                        <span>华通一体机报工操作手册</span>
+                                    </a>
+                                
+                                    <a class="docs-submenu-link " href="/2026/08/04/%E5%8D%8E%E9%80%9AAPP%E6%8A%A5%E5%B7%A5sop/">
+                                        <span>华通APP报工操作手册</span>
+                                    </a>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+                
+                
+                
+                
+                
+                <div class="docs-nav-item ">
+                    <div class="docs-nav-heading">
+                        <a class="docs-nav-link" href="/categories/%E5%9F%BA%E7%A1%80%E8%B5%84%E6%96%99/">
+                            <i class="fas fa-clipboard-check docs-nav-icon"></i>
+                            <span>基础资料</span>
+                        </a>
+                        
+                            <button class="docs-nav-toggle" type="button" data-toggle="collapse" data-target="#docs-section-4" aria-expanded="false" aria-controls="docs-section-4">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        
+                    </div>
+                    
+                        <div class="collapse docs-submenu " id="docs-section-4">
+                            
+                            
+                                
+                                    <a class="docs-submenu-link " href="/2026/09/16/%E5%9F%BA%E7%A1%80%E8%B5%84%E6%96%99%E7%BB%B4%E6%8A%A4/">
+                                        <span>基础资料维护</span>
+                                    </a>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+                
+                
+                
+                
+                
+                <div class="docs-nav-item ">
+                    <div class="docs-nav-heading">
+                        <a class="docs-nav-link" href="/categories/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B/">
+                            <i class="fas fa-calendar-alt docs-nav-icon"></i>
+                            <span>计划排程</span>
+                        </a>
+                        
+                            <button class="docs-nav-toggle" type="button" data-toggle="collapse" data-target="#docs-section-5" aria-expanded="false" aria-controls="docs-section-5">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        
+                    </div>
+                    
+                        <div class="collapse docs-submenu " id="docs-section-5">
+                            
+                            
+                                
+                                    <a class="docs-submenu-link " href="/2026/09/16/%E8%AE%A1%E5%88%92%E6%8E%92%E7%A8%8B%E6%93%8D%E4%BD%9C%E6%95%99%E7%A8%8B/">
+                                        <span>MES计划排程操作手册</span>
+                                    </a>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+        </div>
+    </nav>
+
+            
+            <!-- Post Main Content -->
+            <div class="col-lg-9 col-md-12 docs-main">
+                
+                    <span class="meta d-inline-block">
+    
+        <i class="far fa-bookmark fa-fw"></i>
+        
+
+<a href="/categories/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/">标签打印</a>
+
+    
+    
+    <!-- Date -->
+    
+        <span class="post-meta-split">&nbsp;|&nbsp;</span>
+        <i class="far fa-calendar-check fa-fw"></i>
+        2026-12-07
+    
+    <!-- word count and read count -->
+    
+
+    
+
+    
+</span>  
+                
+                <h2 id="📌-前言"><a href="#📌-前言" class="headerlink" title="📌 前言"></a>📌 前言</h2><p>本文档专为 <strong>跟单、仓库等相关人员</strong> 编写，详细说明 <strong>标签打印</strong> 的完整操作流程。请按照步骤逐步操作，如有疑问请及时联系班组长或IT支持人员。</p>
+<hr>
+<h2 id="📋-目录"><a href="#📋-目录" class="headerlink" title="📋 目录"></a>📋 目录</h2><ol>
+<li><a href="#prepare">前置准备</a></li>
+<li><a href="#Print">装箱标签打印Web端</a><ul>
+<li><a href="#steps">操作步骤</a></li>
+<li><a href="#other">其他情况</a></li>
+</ul>
+</li>
+</ol>
+<hr>
+<p><a id="prepare"></a></p>
+<h2 id="1️⃣-前置准备"><a href="#1️⃣-前置准备" class="headerlink" title="1️⃣ 前置准备"></a>1️⃣ 前置准备</h2><ul>
+<li>需要找到检验班正在生产中的工单。</li>
+</ul>
+<ol>
+<li><p>进入 <strong>生产管理</strong> → <strong>工单调整</strong> 页面，在该页面搜索产品名称，找到对应的工单。<br><div class="img-item" data-src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E5%B7%A5%E5%8D%95%E8%B0%83%E6%95%B4.png" data-sub-html=".caption"><img src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E5%B7%A5%E5%8D%95%E8%B0%83%E6%95%B4.png" alt="工单调整"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">工单调整</span></div></div></p>
+</li>
+<li><p>复制工单号，之后进入 <strong>标签管理</strong> → <strong>装箱标签打印</strong>。<br><div class="img-item" data-src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E8%A3%85%E7%AE%B1%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0.png" data-sub-html=".caption"><img src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E8%A3%85%E7%AE%B1%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0.png" alt="装箱标签打印"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">装箱标签打印</span></div></div></p>
+</li>
+</ol>
+<hr>
+<p><a id="Print"></a></p>
+<h2 id="2️⃣-装箱标签打印Web端"><a href="#2️⃣-装箱标签打印Web端" class="headerlink" title="2️⃣ 装箱标签打印Web端"></a>2️⃣ 装箱标签打印Web端</h2><blockquote>
+<p><strong>整体流程</strong>：进入装箱单打印页面 → 通过工单号找到要打印的工单 → 点击打印 → 填写打印相关的信息</p>
+</blockquote>
+<p><a id="steps"></a></p>
+<h3 id="操作步骤"><a href="#操作步骤" class="headerlink" title="操作步骤"></a>操作步骤</h3><ol>
+<li><p><strong>进行工单搜索</strong><br>在当前页面中，将默认的筛选条件都清空，粘贴工单号进行搜索。<br><div class="img-item" data-src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E6%8C%89%E5%B7%A5%E5%8D%95%E5%8F%B7%E6%90%9C%E7%B4%A2.png" data-sub-html=".caption"><img src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E6%8C%89%E5%B7%A5%E5%8D%95%E5%8F%B7%E6%90%9C%E7%B4%A2.png" alt="按工单号搜索"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">按工单号搜索</span></div></div></p>
+</li>
+<li><p><strong>填写打印的信息</strong><br>找到对应的工单行之后，选择打印。<br>字段说明：  </p>
+<ul>
+<li><strong>注塑批次号</strong>：可以随意输入，打印的标签会优先使用输入的批次号。  </li>
+<li><strong>装箱数量</strong>：包装的标准数量。  </li>
+<li><strong>打印张数</strong>：上限最多200。  </li>
+<li><strong>标签模板</strong>：使用哪个模板，根据出货要求选择正确的模板。<br><div class="img-item" data-src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E6%89%93%E5%8D%B0%E8%AF%A6%E6%83%85%E9%A1%B5%E9%9D%A2.png" data-sub-html=".caption"><img src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E6%89%93%E5%8D%B0%E8%AF%A6%E6%83%85%E9%A1%B5%E9%9D%A2.png" alt="打印详情页面"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">打印详情页面</span></div></div></li>
+</ul>
+</li>
+</ol>
+<hr>
+<p><a id="other"></a></p>
+<h3 id="其他情况"><a href="#其他情况" class="headerlink" title="其他情况"></a>其他情况</h3><p>孔辉需要 GP12 的产品还需要打一张<strong>工序流转卡</strong>。</p>
+<blockquote>
+<p>⚠️ <strong>适用产品清单如下，请先核对产品编号：</strong></p>
+</blockquote>
+<div class="table-responsive">
+<table class="table table-bordered table-striped">
+<thead>
+<tr>
+<th align="left">产品编号</th>
+<th align="left">产品编号</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>A36000000007</code></td>
+<td align="left"><code>KH2941067-127</code></td>
+</tr>
+<tr>
+<td align="left"><code>KH2942067-127</code></td>
+<td align="left"><code>KH2941005-100</code></td>
+</tr>
+<tr>
+<td align="left"><code>KH2942005-100</code></td>
+<td align="left"><code>KH2941006-100</code></td>
+</tr>
+<tr>
+<td align="left"><code>KH2942006-100</code></td>
+<td align="left"><code>KH2941066-127</code></td>
+</tr>
+<tr>
+<td align="left"><code>KH2942066-127</code></td>
+<td align="left"><code>KH2941011-197</code></td>
+</tr>
+<tr>
+<td align="left"><code>KH2942011-197</code></td>
+<td align="left"><code>KH2942012-197</code></td>
+</tr>
+<tr>
+<td align="left"><code>KH2941012-197</code></td>
+<td align="left"><code>KH2942001-211</code></td>
+</tr>
+<tr>
+<td align="left"><code>KH2941001-211</code></td>
+<td align="left"><code>KH2941002-211</code></td>
+</tr>
+<tr>
+<td align="left"><code>KH2942002-211</code></td>
+<td align="left"></td>
+</tr>
+</tbody></table>
+<p><strong>操作步骤：</strong></p>
+<ol>
+<li><p>在 <strong>工单调整</strong> 中找到 GP12 的工单，复制工单号，进入 <strong>计划排程</strong> → <strong>排产下发</strong>，将工单号的前几位粘贴到计划单号中，清空其他的筛选条件。<br><div class="img-item" data-src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E6%8E%92%E4%BA%A7%E4%B8%8B%E5%8F%91.png" data-sub-html=".caption"><img src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E6%8E%92%E4%BA%A7%E4%B8%8B%E5%8F%91.png" alt="排产下发"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">排产下发</span></div></div></p>
+</li>
+<li><p>查询完成之后，选择任意一道工序的生产工单，点击 <strong>打印工序流转卡</strong>。<br><div class="img-item" data-src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E6%89%93%E5%8D%B0%E5%B7%A5%E5%BA%8F%E6%B5%81%E8%BD%AC%E5%8D%A1.png" data-sub-html=".caption"><img src="/2026/12/07/%E6%A0%87%E7%AD%BE%E6%89%93%E5%8D%B0/%E6%89%93%E5%8D%B0%E5%B7%A5%E5%BA%8F%E6%B5%81%E8%BD%AC%E5%8D%A1.png" alt="打印工序流转卡"><div class="img-caption d-block text-center"><span class="center-caption text-muted border-bottom">打印工序流转卡</span></div></div></p>
+</li>
+</ol>
+<hr>
+<h2 id="📌-更新记录"><a href="#📌-更新记录" class="headerlink" title="📌 更新记录"></a>📌 更新记录</h2><div class="table-responsive">
+<table class="table table-bordered table-striped">
+<thead>
+<tr>
+<th align="left">版本</th>
+<th align="left">日期</th>
+<th align="left">更新内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">v1.0</td>
+<td align="left">2026-12-07</td>
+<td align="left">初始版本，涵盖标签打印全流程。</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>💡 如有操作异常或疑问，请及时联系现场班组长或IT支持人员。</p>
+</blockquote>
+
+            </div>
+
+            <!-- Post information -->
+            
+    <div class="post-tags docs-post-extra">
+        
+            <i class="fas fa-tag" style="vertical-align: middle;font-size: .8rem;"></i>
+            tags:&nbsp;
+            
+            
+        
+            <a href="/tags/条码/">#条码</a> <a href="/tags/扫码/">#扫码</a>
+        
+    </div>
+
+
+            
+    <div class="post-navigation docs-post-extra">
+        <ul class="pagination d-block text-center">
+            
+            
+                <li class="next page-item d-inline"><a href="/2026/12/02/%E6%9D%A1%E7%A0%81%E5%BD%95%E5%85%A5/" class="page-link float-right">上一页  &rarr;</a></li>
+            
+        </ul>
+    </div>
+
+
+
+            
+                <!-- Comments -->
+                
+
+                
+
+            
+
+        </div>
+    </div>
+</article> 
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tocbot/4.4.2/tocbot.css">
+    <style>
+        #toc-content .toc-link::before {
+            background-color: transparent;
+            max-height: 25px;
+        }
+
+        #toc-content .toc-link.is-active-link::before {
+            background-color: #404040;
+        }
+    </style>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/tocbot/4.4.2/tocbot.min.js"></script>
+    <div class="ui-toc dropup scrollspy-body pull-right" style="right: 3%;">
+        <button type="button" class="toc-btn btn btn-light" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-display="static">
+            <i class="fas fa-list"></i>
+        </button>
+        <div class="dropdown-menu dropdown-menu-right p-2"  aria-labelledby="tocLabel">
+            <div class="toc-widget">
+                <div id="toc-content" class="text-truncate">
+                </div>
+            </div>
+            <div class="toc-menu pt-3 pl-4">
+                <a class="expand-toggle d-block py-1" href="#"><span class="expand-text">全部展开</span><span class="close-text" style="display: none;">全部收起</span></a>
+                <a class="back-to-top d-block py-1" href="#">回到顶部</a>
+                <a class="go-to-bottom d-block py-1" href="#">移至底部</a>
+            </div>
+        </div>
+    </div>
+    <script>
+        tocbot.init({
+            // Where to render the table of contents.
+            tocSelector: '#toc-content',
+            // Where to grab the headings to build the table of contents.
+            contentSelector: 'article',
+            // Which headings to grab inside of the contentSelector element.
+            headingSelector: 'h1, h2, h3',
+            // For headings inside relative or absolute positioned containers within content.
+            hasInnerContainers: true,
+        });
+    </script>
+
+
+    
+
+
+    <!-- Footer -->
+    <hr />
+
+<!-- Footer -->
+<footer id="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 offset-lg-2 col-md-10 offset-md-1 text-center">
+                <ul class="list-inline">
+                    
+
+                    
+
+                    
+
+                    
+
+                    
+
+                    
+                </ul>
+                <ul class="copyright footer-menu list-inline">
+                    
+                    
+                        <li class="list-inline-item">
+                            
+                            
+                            <a href="/">
+                                
+                                    首页
+                                
+                            </a>
+                        </li>
+                    
+                        <li class="list-inline-item">
+                            
+                                <span class="copyright-split">&nbsp;|&nbsp;</span>
+                            
+                            
+                            <a href="/archives">
+                                
+                                    归档
+                                
+                            </a>
+                        </li>
+                    
+                        <li class="list-inline-item">
+                            
+                                <span class="copyright-split">&nbsp;|&nbsp;</span>
+                            
+                            
+                            <a href="/tags">
+                                
+                                    标签
+                                
+                            </a>
+                        </li>
+                    
+                        <li class="list-inline-item">
+                            
+                                <span class="copyright-split">&nbsp;|&nbsp;</span>
+                            
+                            
+                            <a href="/categories">
+                                
+                                    分类
+                                
+                            </a>
+                        </li>
+                    
+                        <li class="list-inline-item">
+                            
+                                <span class="copyright-split">&nbsp;|&nbsp;</span>
+                            
+                            
+                            <a href="/about">
+                                
+                                    关于
+                                
+                            </a>
+                        </li>
+                    
+                </ul>
+                <p class="copyright footer-author">
+                    &copy; -2026 
+                    <a rel="external" class="copyright-link" href="" target="_blank">jiakeshan</a><br/>
+                    Powered by <a rel="external" class="copyright-link" href="https://hexo.io/" target="_blank">Hexo</a>  
+                    <span class="copyright-split">&nbsp;|&nbsp;&nbsp;</span>
+                    Theme <a rel="external" class="copyright-link" href="https://github.com/luswdev/hexo-theme-clean.git" target="_blank">Clean</a>
+                    
+                    
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+    <!-- After footer scripts -->
+    <!-- jQuery -->
+<script src="//cdn.jsdelivr.net/npm/jquery@2.1.4/dist/jquery.min.js"></script>
+
+<!-- For drop down -->
+<script src="//cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+
+<!-- Bootstrap -->
+<script src="//cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"></script>
+<!-- Gallery -->
+<script src="//cdn.jsdelivr.net/npm/lightgallery@1.6.11/dist/js/lightgallery-all.min.js"></script>
+<!-- Busuanzi -->
+
+
+<!-- Search script -->
+
+<script src="/js/search.js"></script>
+
+<script type="text/javascript">
+    $(function () {
+        searchFunc( '/search.xml' , 'searchInput', 'searchResult');
+    });
+</script>
+
+
+
+<script src="/js/main.js"></script>
+
+
+
+    <!-- Search Modal -->
+    <!-- Modal -->
+<div class="modal fade" id="searchModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+        <div class="modal-content overflow-auto">
+            <div class="modal-header">
+                <input type="text" class="form-control" placeholder="搜索关键词..." id="searchInput">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <div id="searchResult">
+                    <div class="search-empty text-center text-muted p-5">
+                        <i class="far fa-meh"></i>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </div>
+</div>
+
+
+</body>
+</html>
